@@ -1,0 +1,3 @@
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0   # provides cv2.face.LBPHFaceRecognizer
+numpy>=1.24.0

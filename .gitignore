@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Models & data (large binaries — track selectively)
+models/trained_model.yml
+models/labels.pkl
+data/known_faces/*/
+
+# Attendance CSVs generated at runtime
+data/attendance/*.csv
+data/attendance/*.html
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
